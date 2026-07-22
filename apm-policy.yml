@@ -1,10 +1,10 @@
 ﻿name: "Politica de Seguridad IA - HarveyAquinoMas"
-version: "1.0.1"
+version: "1.0.2"
 enforcement: warn
 
 dependencies:
   allow:
-    - "HarveyAquinoMas/**"
+    - "harveyaquinomas/**"
   deny:
     - "untrusted-org/**"
 
