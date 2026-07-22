@@ -1,0 +1,14 @@
+﻿name: "Politica de Seguridad IA - HarveyAquinoMas"
+version: "1.0.0"
+enforcement: warn
+
+dependencies:
+  allow:
+    - "HarveyAquinoMas/**"
+  deny:
+    - "untrusted-org/**"
+
+mcp:
+  self_defined: warn
+  transport:
+    allow: [stdio, streamable-http]
